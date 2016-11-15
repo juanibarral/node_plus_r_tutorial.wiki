@@ -32,6 +32,13 @@ Para terminar el servicio de Rserve, debe instalar el paquete RSclient y apagar 
 ```
 > node index.js
 ```
+### Despliegue
+Para desplegar la aplicación, abra un explorador web y vaya a la dirección `http://localhost:4000`. Una vez abierta, de click en `get data` y espere un momento mientras el servidor envía los datos al cliente para renderizarlos. Una vez renderizados, haga click en `cluster data` para que el servidor se comunique con R para hacer el clustering de los datos. 
+
+#### Debug
+Para hacer debug de la aplicación, puede utilizar el debugger del navegador. En Chrome, haga click derecho en cualquier parte de la página y de click en `inspect`.
+
+### Edición de código
 Para cambiar el código del cliente `client/client_side.js` , necesita instalar browserify
 ```
 > npm install -g browserify
