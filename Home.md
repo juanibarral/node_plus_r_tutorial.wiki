@@ -31,6 +31,7 @@ Cuando desee terminar de usar el servicio de Rserve, debe instalar el paquete RS
 
 * Instale todas las dependencias
 ```
+> cd node_plus_r_tutorial
 > npm install
 ```
 * Lance la aplicación
