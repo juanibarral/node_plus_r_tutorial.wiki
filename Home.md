@@ -38,6 +38,8 @@ Para desplegar la aplicación, abra un explorador web y vaya a la dirección `ht
 #### Debug
 Para hacer debug de la aplicación, puede utilizar el debugger del navegador. En Chrome, haga click derecho en cualquier parte de la página y de click en `inspect`.
 
+En el caso del servidor, los mensajes de error deben aparecer en la consola de comandos
+
 ### Edición de código
 Para cambiar el código del cliente `client/client_side.js` , necesita instalar browserify
 ```
