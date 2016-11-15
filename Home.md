@@ -15,6 +15,12 @@ Si le sale este error `Fatal error: you must specify '--save', '--no-save' or '-
 ```
 > Rserve(args='--vanilla')
 ```
+Para terminar el servicio de Rserve, debe instalar el paquete RSclient y apagar el servicio así:
+```
+> require("RSclient")
+> c <- RSconnect()
+> RSshutdown(c)
+```
 ### Configuración de NodeJS
 * Baje el código de github 
 
