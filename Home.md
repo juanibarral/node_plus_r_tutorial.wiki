@@ -22,19 +22,14 @@ Para terminar el servicio de Rserve, debe instalar el paquete RSclient y apagar 
 > RSshutdown(c)
 ```
 ### Configuración de NodeJS
-* Baje el código de github 
+* clone el repositorio de github 
+```
+> git clone https://github.com/juanibarral/node_plus_r_tutorial.git
+```
 
 * Instale todas las dependencias
 ```
 > npm install
-```
-* Instale browserify
-```
-> npm install -g browserify
-```
-* Genere `bundle.js`
-```
-> browserify client/client_side.js --standalone my_client > public/js/bundle.js
 ```
 * Lance la aplicación
 ```
