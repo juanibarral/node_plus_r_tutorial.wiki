@@ -3,7 +3,7 @@
 ### Configuración de R
 Estando en R o RStudio instale RJSONIO
 ```
-> install.packages("RJSONIO)
+> install.packages("RJSONIO")
 ```
 Instale y configure Rserve
 ```
